@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.talenclient.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "AbstractClientPlayerEntityMixin",
+    "BackgroundRendererMixin",
+    "BossBarHudMixin",
+    "CameraMixin",
+    "ChatHudMixin",
+    "ClientConnectionMixin",
+    "EntityMixin",
+    "GameRendererMixin",
+    "HeldItemRendererMixin",
+    "LightmapTextureManagerMixin",
+    "MinecraftClientMixin",
+    "MouseMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "OverlayTextureMixin",
+    "PlayerEntityRendererMixin",
+    "SplashOverlayMixin",
+    "WindowMixin",
+    "WorldMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

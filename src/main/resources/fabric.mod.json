@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "talenclient",
+  "version": "${version}",
+  "name": "TalenClient",
+  "icon": "assets/talenclient/icon.png",
+  "description": "TalenClient - Minimalist, modern Minecraft 1.20.1 client with customizable mod menu and draggable HUD editor.",
+  "authors": [
+    "TalenClient"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.talenclient.TalenClient"
+    ]
+  },
+  "mixins": [
+    "talenclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
